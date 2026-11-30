@@ -8,179 +8,182 @@ msgstr ""
 "Project-Id-Version: mouse-touchpad-plug\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 17:39+0000\n"
-"PO-Revision-Date: 2021-04-21 20:13+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-mouse-touchpad/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"mouse-touchpad/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 4.4.2\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: src/Plug.vala:50
 msgid "Mouse & Touchpad"
-msgstr ""
+msgstr "Մկնիկ և հպահարթակ"
 
 #: src/Plug.vala:51
 msgid "Configure mouse and touchpad"
-msgstr ""
+msgstr "Կարգավորել մկնիկն և հպահարթակը"
 
 #: src/Plug.vala:114 src/Views/Clicking.vala:11
 msgid "Clicking"
-msgstr ""
+msgstr "Սեղմում"
 
 #: src/Plug.vala:115 src/Views/Clicking.vala:90
 msgid "Double-click Speed"
-msgstr ""
+msgstr "Կրկնակի սեղմման արագություն"
 
 #: src/Plug.vala:116 src/Views/Clicking.vala:100
 msgid "Dwell Click"
-msgstr ""
+msgstr "Սեղմում սպասման միջոցով"
 
 #: src/Plug.vala:117 src/Views/Clicking.vala:50
 msgid "Primary Button"
-msgstr ""
+msgstr "Հիմնական կոճակ"
 
 #: src/Plug.vala:118 src/Views/Clicking.vala:59
 msgid "Long-press Secondary Click"
-msgstr ""
+msgstr "Երկրորդական սեղմում երկար պահելով"
 
 #: src/Plug.vala:119 src/Views/Clicking.vala:130
 msgid "Middle Click Paste"
-msgstr ""
+msgstr "Տեղադրում միջին կոճակով"
 
 #: src/Plug.vala:121 src/Plug.vala:122 src/Plug.vala:123 src/Plug.vala:124
 #: src/Views/Mouse.vala:11
 msgid "Mouse"
-msgstr ""
+msgstr "Մկնիկ"
 
 #: src/Plug.vala:122 src/Plug.vala:128 src/Plug.vala:138
 #: src/Views/Mouse.vala:27 src/Views/PointingStick.vala:27
 #: src/Views/Touchpad.vala:31
 msgid "Pointer Speed"
-msgstr ""
+msgstr "Ցուցիչի արագությունը"
 
 #: src/Plug.vala:123 src/Plug.vala:129 src/Views/Mouse.vala:46
 #: src/Views/PointingStick.vala:53
 msgid "Pointer Acceleration"
-msgstr ""
+msgstr "Ցուցիչի արագացում"
 
 #: src/Plug.vala:124 src/Plug.vala:143 src/Views/Mouse.vala:56
 #: src/Views/Touchpad.vala:137
 msgid "Natural Scrolling"
-msgstr ""
+msgstr "Բնական ոլորում"
 
 #: src/Plug.vala:126 src/Plug.vala:128 src/Plug.vala:129 src/Plug.vala:130
 #: src/Views/PointingStick.vala:11
 msgid "Pointing Stick"
-msgstr ""
+msgstr "Ցուցման լծակ"
 
 #: src/Plug.vala:127
 msgid "TrackPoint"
-msgstr ""
+msgstr "TrackPoint"
 
 #: src/Plug.vala:130 src/Plug.vala:142 src/Views/PointingStick.vala:79
 #: src/Views/Touchpad.vala:97
 msgid "Scroll Method"
-msgstr ""
+msgstr "Ոլորման եղանակ"
 
 #: src/Plug.vala:132 src/Views/Pointing.vala:10
 msgid "Pointing"
-msgstr ""
+msgstr "Ցուցում"
 
 #: src/Plug.vala:133 src/Views/Pointing.vala:81
 msgid "Pointer Size"
-msgstr ""
+msgstr "Ցուցիչի չափը"
 
 #: src/Plug.vala:134 src/Views/Pointing.vala:90
 msgid "Reveal Pointer"
-msgstr ""
+msgstr "Ցույց տալ ցուցիչի դիրքը"
 
 #: src/Plug.vala:135 src/Views/Pointing.vala:22
 msgid "Control Pointer Using Keypad"
-msgstr ""
+msgstr "Կառավարել ցուցիչը թվային ստեղնահարթակով"
 
 #: src/Plug.vala:137 src/Plug.vala:138 src/Plug.vala:139 src/Plug.vala:140
 #: src/Plug.vala:141 src/Plug.vala:142 src/Plug.vala:143 src/Plug.vala:144
 #: src/Plug.vala:145 src/Views/Touchpad.vala:13
 msgid "Touchpad"
-msgstr ""
+msgstr "Հպահարթակ"
 
 #: src/Plug.vala:139 src/Views/Touchpad.vala:74
 msgid "Tap to click"
-msgstr ""
+msgstr "Հպումը՝ որպես սեղմում"
 
 #: src/Plug.vala:140 src/Views/Touchpad.vala:78
 msgid "Double-tap and move to drag"
-msgstr ""
+msgstr "Կրկնակի հպեք և շարժեք՝ քաշելու համար"
 
 #: src/Plug.vala:141 src/Views/Touchpad.vala:68
 msgid "Physical Secondary Clicking"
-msgstr ""
+msgstr "Ֆիզիկական երկրորդական սեղմում"
 
 #: src/Plug.vala:144
 msgid "Ignore while typing"
-msgstr ""
+msgstr "Անտեսել մուտքագրելիս"
 
 #: src/Plug.vala:145
 msgid "Ignore when mouse is connected"
-msgstr ""
+msgstr "Անտեսել, երբ մկնիկը միացված է"
 
 #: src/Plug.vala:147 src/Plug.vala:148 src/Plug.vala:149 src/Plug.vala:150
 #: src/Views/Gestures.vala:25
 msgid "Gestures"
-msgstr ""
+msgstr "Ժեստեր"
 
 #: src/Plug.vala:148 src/Views/Gestures.vala:74 src/Views/Gestures.vala:84
 msgid "Multitasking View"
-msgstr ""
+msgstr "Բազմախնդիր դիտում"
 
 #: src/Plug.vala:149
 msgid "Switch Workspaces"
-msgstr ""
+msgstr "Փոխել աշխատանքային տարածքը"
 
 #: src/Plug.vala:150
 msgid "Maximize Window"
-msgstr ""
+msgstr "Ընդլայնել պատուհանը"
 
 #: src/Views/Clicking.vala:9
 msgid "Behavior"
-msgstr ""
+msgstr "Վարք"
 
 #. / TRANSLATORS: Used as "Primary Button: Left"
 #: src/Views/Clicking.vala:23
 msgctxt "mouse-button"
 msgid "Left"
-msgstr ""
+msgstr "Ձախ"
 
 #. / TRANSLATORS: Used as "Primary Button: Right";
 #: src/Views/Clicking.vala:33
 msgctxt "mouse-button"
 msgid "Right"
-msgstr ""
+msgstr "Աջ"
 
 #: src/Views/Clicking.vala:61
 msgid "Long-press and release the primary button to secondary click"
 msgstr ""
+"Երկրորդական սեղմման համար երկար սեղմած պահեք հիմնական կոճակն և բաց թողեք"
 
 #: src/Views/Clicking.vala:92
 msgid "How quickly two clicks in a row will be treated as a double-click"
-msgstr ""
+msgstr "Որքան արագ իրար հաջորդող երկու սեղմումները կհամարվեն կրկնակի սեղմում"
 
 #: src/Views/Clicking.vala:102
 msgid "Hold the pointer still to automatically click"
-msgstr ""
+msgstr "Ցուցիչն անշարժ պահեք՝ ավտոմատ սեղմելու համար"
 
 #: src/Views/Clicking.vala:132
 msgid "Middle or three-finger click on an input to paste selected text"
 msgstr ""
+"Ընտրված տեքստը տեղադրելու համար մուտքագրման դաշտում սեղմեք միջին կոճակով կամ "
+"երեք մատով"
 
 #: src/Views/Clicking.vala:179 src/Views/Clicking.vala:184
 #, c-format
 msgid "%.1f seconds"
-msgstr ""
+msgstr "%.1f վայրկյան"
 
 #: src/Views/Gestures.vala:35 src/Views/Gestures.vala:46
 #: src/Views/Gestures.vala:73 src/Views/Gestures.vala:83
@@ -190,64 +193,64 @@ msgstr "Ոչինչ չանել"
 
 #: src/Views/Gestures.vala:36 src/Views/Gestures.vala:47
 msgid "Switch to workspace"
-msgstr ""
+msgstr "Անցնել աշխատանքային տարածք"
 
 #: src/Views/Gestures.vala:37 src/Views/Gestures.vala:48
 msgid "Move active window to workspace"
-msgstr ""
+msgstr "Ակտիվ պատուհանը տեղափոխել աշխատանքային տարածք"
 
 #: src/Views/Gestures.vala:38 src/Views/Gestures.vala:49
 msgid "Cycle windows"
-msgstr ""
+msgstr "Շրջել պատուհանների միջև"
 
 #: src/Views/Gestures.vala:40 src/Views/Gestures.vala:77
 #: src/Views/Gestures.vala:113
 msgid "Three fingers:"
-msgstr ""
+msgstr "Երեք մատով՝"
 
 #: src/Views/Gestures.vala:51 src/Views/Gestures.vala:87
 #: src/Views/Gestures.vala:122
 msgid "Four fingers:"
-msgstr ""
+msgstr "Չորս մատով՝"
 
 #: src/Views/Gestures.vala:66
 msgid "Swipe Horizontally"
-msgstr ""
+msgstr "Սահեցնել հորիզոնական"
 
 #: src/Views/Gestures.vala:75 src/Views/Gestures.vala:85
 msgid "Toggle maximized"
-msgstr ""
+msgstr "Փոխարկել ընդլայնումը"
 
 #: src/Views/Gestures.vala:102
 msgid "Swipe Up"
-msgstr ""
+msgstr "Սահեցնել վերև"
 
 #: src/Views/Gestures.vala:111 src/Views/Gestures.vala:120
 msgid "Zoom"
-msgstr ""
+msgstr "Մասշտաբավորում"
 
 #: src/Views/Gestures.vala:137
 msgid "Pinch"
-msgstr ""
+msgstr "Կծկում"
 
 #: src/Views/Mouse.vala:9 src/Views/PointingStick.vala:9
 msgid "Devices"
-msgstr ""
+msgstr "Սարքեր"
 
 #: src/Views/Mouse.vala:23 src/Views/PointingStick.vala:23
 #: src/Views/Pointing.vala:32 src/Views/Touchpad.vala:27
 msgid "Slower"
-msgstr ""
+msgstr "Ավելի դանդաղ"
 
 #: src/Views/Mouse.vala:25 src/Views/PointingStick.vala:25
 #: src/Views/Pointing.vala:34 src/Views/Touchpad.vala:29
 msgid "Faster"
-msgstr ""
+msgstr "Ավելի արագ"
 
 #: src/Views/Mouse.vala:31 src/Views/PointingStick.vala:31
 #: src/Views/PointingStick.vala:57
 msgid "Hardware default"
-msgstr ""
+msgstr "Սարքավորման լռելյայնը"
 
 #: src/Views/Mouse.vala:32 src/Views/PointingStick.vala:36
 #: src/Views/PointingStick.vala:62
@@ -256,68 +259,68 @@ msgstr "Ոչ մեկը"
 
 #: src/Views/Mouse.vala:35 src/Views/PointingStick.vala:41
 msgid "Adaptive"
-msgstr ""
+msgstr "Հարմարվող"
 
 #: src/Views/Mouse.vala:58 src/Views/Touchpad.vala:139
 msgid "Scrolling moves the content, not the view"
-msgstr ""
+msgstr "Ոլորելիս շարժվում է բովանդակությունը, ոչ թե տեսքը"
 
 #: src/Views/PointingStick.vala:67
 msgid "While the middle button is held down"
-msgstr ""
+msgstr "Միջին կոճակը սեղմած պահելիս"
 
 #: src/Views/Pointing.vala:23
 msgid "This disables both levels of keys on the numeric keypad"
-msgstr ""
+msgstr "Սա անջատում է թվային ստեղնահարթակի ստեղների երկու մակարդակները"
 
 #: src/Views/Pointing.vala:44
 msgid "Small"
-msgstr ""
+msgstr "Փոքր"
 
 #: src/Views/Pointing.vala:58
 msgid "Medium"
-msgstr ""
+msgstr "Միջին"
 
 #: src/Views/Pointing.vala:72
 msgid "Large"
-msgstr ""
+msgstr "Մեծ"
 
 #: src/Views/Pointing.vala:92
 msgid "Pressing the control key will highlight the position of the pointer"
-msgstr ""
+msgstr "Control ստեղնը սեղմելիս ընդգծվում է ցուցիչի դիրքը"
 
 #: src/Views/Touchpad.vala:41
 msgid "Multitouch"
-msgstr ""
+msgstr "Բազմահպում"
 
 #: src/Views/Touchpad.vala:58
 msgid "Areas"
-msgstr ""
+msgstr "Տարածքներ"
 
 #: src/Views/Touchpad.vala:82
 msgid "Continue dragging if the finger is only lifted briefly"
-msgstr ""
+msgstr "Շարունակել քաշումը, եթե մատը բարձրացվել է միայն կարճ ժամանակով"
 
 #: src/Views/Touchpad.vala:93
 msgid "Tapping"
-msgstr ""
+msgstr "Հպում"
 
 #: src/Views/Touchpad.vala:102
 msgid "Two-finger"
-msgstr ""
+msgstr "Երկու մատով"
 
 #: src/Views/Touchpad.vala:117
 msgid "Edge"
-msgstr ""
+msgstr "Եզրով"
 
 #: src/Views/Touchpad.vala:148
 msgid "Ignore"
-msgstr ""
+msgstr "Անտեսել"
 
 #: src/Views/Touchpad.vala:150
 msgid "While typing"
-msgstr ""
+msgstr "Մուտքագրելիս"
 
 #: src/Views/Touchpad.vala:151
 msgid "When mouse is connected"
-msgstr ""
+msgstr "Երբ մկնիկը միացված է"

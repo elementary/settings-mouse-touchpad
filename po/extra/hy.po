@@ -8,25 +8,28 @@ msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-27 17:39+0000\n"
-"PO-Revision-Date: 2018-12-05 09:39-0800\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"mouse-touchpad-plug-extra/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 2026.5\n"
 
 #: data/mouse-touchpad.metainfo.xml.in:10
 msgid "Mouse & Touchpad Settings"
-msgstr ""
+msgstr "Մկնիկի և հպահարթակի կարգավորումներ"
 
 #: data/mouse-touchpad.metainfo.xml.in:11
 msgid "Configure mouse and touchpad"
-msgstr ""
+msgstr "Կարգավորել մկնիկն և հպահարթակը"
 
 #: data/mouse-touchpad.metainfo.xml.in:40
 msgid "elementary, Inc."
-msgstr ""
+msgstr "elementary, Inc."
 
 #: data/mouse-touchpad.metainfo.xml.in:48
 #: data/mouse-touchpad.metainfo.xml.in:62
@@ -37,12 +40,12 @@ msgstr ""
 #: data/mouse-touchpad.metainfo.xml.in:122
 #: data/mouse-touchpad.metainfo.xml.in:135
 msgid "Minor updates:"
-msgstr ""
+msgstr "Փոքր թարմացումներ՝"
 
 #: data/mouse-touchpad.metainfo.xml.in:50
 #: data/mouse-touchpad.metainfo.xml.in:86
 msgid "Improved screen reader compatibility"
-msgstr ""
+msgstr "Բարելավվել է համատեղելիությունն էկրանի ընթերցիչի հետ"
 
 #: data/mouse-touchpad.metainfo.xml.in:51
 #: data/mouse-touchpad.metainfo.xml.in:64
@@ -53,44 +56,50 @@ msgstr ""
 #: data/mouse-touchpad.metainfo.xml.in:124
 #: data/mouse-touchpad.metainfo.xml.in:140
 msgid "Updated translations"
-msgstr ""
+msgstr "Թարմացված թարգմանություններ"
 
 #: data/mouse-touchpad.metainfo.xml.in:76
 msgid "Sidebar position is now remembered"
-msgstr ""
+msgstr "Կողագոտու դիրքն այժմ հիշվում է"
 
 #: data/mouse-touchpad.metainfo.xml.in:99
 msgid "Redesigned, easier to read views with more helpful descriptions"
 msgstr ""
+"Տեսքերը վերաձևավորվել են՝ դառնալով ավելի դյուրընթեռնելի, ավելի օգտակար "
+"նկարագրություններով"
 
 #: data/mouse-touchpad.metainfo.xml.in:100
 msgid ""
 "Add \"Cycle windows\" and \"Move active window to workspace\" as gesture "
 "options"
 msgstr ""
+"Որպես ժեստերի ընտրանքներ ավելացվել են «Շրջել պատուհանների միջև» և «Ակտիվ "
+"պատուհանը տեղափոխել աշխատանքային տարածք»"
 
 #: data/mouse-touchpad.metainfo.xml.in:110
 msgid "Update for OS 7"
-msgstr ""
+msgstr "Թարմացում OS 7-ի համար"
 
 #: data/mouse-touchpad.metainfo.xml.in:118
 #: data/mouse-touchpad.metainfo.xml.in:131
 msgid "New features:"
-msgstr ""
+msgstr "Նոր հնարավորություններ՝"
 
 #: data/mouse-touchpad.metainfo.xml.in:120
 msgid "New toggle for “Double-tap and move to drag”"
 msgstr ""
+"«Կրկնակի հպեք և շարժեք՝ քաշելու համար» ընտրանքի համար ավելացվել է նոր "
+"փոխարկիչ"
 
 #: data/mouse-touchpad.metainfo.xml.in:133
 #: data/mouse-touchpad.metainfo.xml.in:138
 msgid "Multitouch gesture options"
-msgstr ""
+msgstr "Բազմահպման ժեստերի ընտրանքներ"
 
 #: data/mouse-touchpad.metainfo.xml.in:137
 msgid "Add more snap points to pointer speed sliders"
-msgstr ""
+msgstr "Ցուցիչի արագության սահիչներին ավելացվել են կցման նոր կետեր"
 
 #: data/mouse-touchpad.metainfo.xml.in:139
 msgid "Redesigned touchpad settings"
-msgstr ""
+msgstr "Վերաձևավորվել են հպահարթակի կարգավորումները"

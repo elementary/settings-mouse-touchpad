@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 17:39+0000\n"
+"POT-Creation-Date: 2026-12-08 18:12+0000\n"
 "PO-Revision-Date: 2020-04-08 20:16+0000\n"
 "Last-Translator: nasserbinlaboun <nasser1990com@gmail.com>\n"
 "Language-Team: Arabic <https://l10n.elementary.io/projects/switchboard/mouse-"
@@ -33,68 +33,70 @@ msgid "elementary, Inc."
 msgstr ""
 
 #: data/mouse-touchpad.metainfo.xml.in:48
-#: data/mouse-touchpad.metainfo.xml.in:62
-#: data/mouse-touchpad.metainfo.xml.in:74
-#: data/mouse-touchpad.metainfo.xml.in:84
-#: data/mouse-touchpad.metainfo.xml.in:97
-#: data/mouse-touchpad.metainfo.xml.in:108
-#: data/mouse-touchpad.metainfo.xml.in:122
-#: data/mouse-touchpad.metainfo.xml.in:135
+#: data/mouse-touchpad.metainfo.xml.in:57
+#: data/mouse-touchpad.metainfo.xml.in:71
+#: data/mouse-touchpad.metainfo.xml.in:83
+#: data/mouse-touchpad.metainfo.xml.in:93
+#: data/mouse-touchpad.metainfo.xml.in:106
+#: data/mouse-touchpad.metainfo.xml.in:117
+#: data/mouse-touchpad.metainfo.xml.in:131
+#: data/mouse-touchpad.metainfo.xml.in:144
 msgid "Minor updates:"
 msgstr ""
 
 #: data/mouse-touchpad.metainfo.xml.in:50
+#: data/mouse-touchpad.metainfo.xml.in:60
+#: data/mouse-touchpad.metainfo.xml.in:73
 #: data/mouse-touchpad.metainfo.xml.in:86
-msgid "Improved screen reader compatibility"
-msgstr ""
-
-#: data/mouse-touchpad.metainfo.xml.in:51
-#: data/mouse-touchpad.metainfo.xml.in:64
-#: data/mouse-touchpad.metainfo.xml.in:77
-#: data/mouse-touchpad.metainfo.xml.in:87
-#: data/mouse-touchpad.metainfo.xml.in:101
-#: data/mouse-touchpad.metainfo.xml.in:111
-#: data/mouse-touchpad.metainfo.xml.in:124
-#: data/mouse-touchpad.metainfo.xml.in:140
+#: data/mouse-touchpad.metainfo.xml.in:96
+#: data/mouse-touchpad.metainfo.xml.in:110
+#: data/mouse-touchpad.metainfo.xml.in:120
+#: data/mouse-touchpad.metainfo.xml.in:133
+#: data/mouse-touchpad.metainfo.xml.in:149
 msgid "Updated translations"
 msgstr "ترجمات محدثة"
 
-#: data/mouse-touchpad.metainfo.xml.in:76
+#: data/mouse-touchpad.metainfo.xml.in:59
+#: data/mouse-touchpad.metainfo.xml.in:95
+msgid "Improved screen reader compatibility"
+msgstr ""
+
+#: data/mouse-touchpad.metainfo.xml.in:85
 msgid "Sidebar position is now remembered"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:99
+#: data/mouse-touchpad.metainfo.xml.in:108
 msgid "Redesigned, easier to read views with more helpful descriptions"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:100
+#: data/mouse-touchpad.metainfo.xml.in:109
 msgid ""
 "Add \"Cycle windows\" and \"Move active window to workspace\" as gesture "
 "options"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:110
+#: data/mouse-touchpad.metainfo.xml.in:119
 msgid "Update for OS 7"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:118
-#: data/mouse-touchpad.metainfo.xml.in:131
+#: data/mouse-touchpad.metainfo.xml.in:127
+#: data/mouse-touchpad.metainfo.xml.in:140
 msgid "New features:"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:120
+#: data/mouse-touchpad.metainfo.xml.in:129
 msgid "New toggle for “Double-tap and move to drag”"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:133
-#: data/mouse-touchpad.metainfo.xml.in:138
+#: data/mouse-touchpad.metainfo.xml.in:142
+#: data/mouse-touchpad.metainfo.xml.in:147
 msgid "Multitouch gesture options"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:137
+#: data/mouse-touchpad.metainfo.xml.in:146
 msgid "Add more snap points to pointer speed sliders"
 msgstr ""
 
-#: data/mouse-touchpad.metainfo.xml.in:139
+#: data/mouse-touchpad.metainfo.xml.in:148
 msgid "Redesigned touchpad settings"
 msgstr ""

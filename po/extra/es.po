@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 17:39+0000\n"
+"POT-Creation-Date: 2026-12-08 18:12+0000\n"
 "PO-Revision-Date: 2026-03-23 17:55+0000\n"
 "Last-Translator: anonymous <noreply@weblate.org>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/settings/"
@@ -32,43 +32,45 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/mouse-touchpad.metainfo.xml.in:48
-#: data/mouse-touchpad.metainfo.xml.in:62
-#: data/mouse-touchpad.metainfo.xml.in:74
-#: data/mouse-touchpad.metainfo.xml.in:84
-#: data/mouse-touchpad.metainfo.xml.in:97
-#: data/mouse-touchpad.metainfo.xml.in:108
-#: data/mouse-touchpad.metainfo.xml.in:122
-#: data/mouse-touchpad.metainfo.xml.in:135
+#: data/mouse-touchpad.metainfo.xml.in:57
+#: data/mouse-touchpad.metainfo.xml.in:71
+#: data/mouse-touchpad.metainfo.xml.in:83
+#: data/mouse-touchpad.metainfo.xml.in:93
+#: data/mouse-touchpad.metainfo.xml.in:106
+#: data/mouse-touchpad.metainfo.xml.in:117
+#: data/mouse-touchpad.metainfo.xml.in:131
+#: data/mouse-touchpad.metainfo.xml.in:144
 msgid "Minor updates:"
 msgstr "Actualizaciones menores:"
 
 #: data/mouse-touchpad.metainfo.xml.in:50
+#: data/mouse-touchpad.metainfo.xml.in:60
+#: data/mouse-touchpad.metainfo.xml.in:73
 #: data/mouse-touchpad.metainfo.xml.in:86
-msgid "Improved screen reader compatibility"
-msgstr "Se mejoró la compatibilidad con lectores de pantalla"
-
-#: data/mouse-touchpad.metainfo.xml.in:51
-#: data/mouse-touchpad.metainfo.xml.in:64
-#: data/mouse-touchpad.metainfo.xml.in:77
-#: data/mouse-touchpad.metainfo.xml.in:87
-#: data/mouse-touchpad.metainfo.xml.in:101
-#: data/mouse-touchpad.metainfo.xml.in:111
-#: data/mouse-touchpad.metainfo.xml.in:124
-#: data/mouse-touchpad.metainfo.xml.in:140
+#: data/mouse-touchpad.metainfo.xml.in:96
+#: data/mouse-touchpad.metainfo.xml.in:110
+#: data/mouse-touchpad.metainfo.xml.in:120
+#: data/mouse-touchpad.metainfo.xml.in:133
+#: data/mouse-touchpad.metainfo.xml.in:149
 msgid "Updated translations"
 msgstr "Traducciones actualizadas"
 
-#: data/mouse-touchpad.metainfo.xml.in:76
+#: data/mouse-touchpad.metainfo.xml.in:59
+#: data/mouse-touchpad.metainfo.xml.in:95
+msgid "Improved screen reader compatibility"
+msgstr "Se mejoró la compatibilidad con lectores de pantalla"
+
+#: data/mouse-touchpad.metainfo.xml.in:85
 msgid "Sidebar position is now remembered"
 msgstr "Ahora se recuerda la posición de la barra lateral"
 
-#: data/mouse-touchpad.metainfo.xml.in:99
+#: data/mouse-touchpad.metainfo.xml.in:108
 msgid "Redesigned, easier to read views with more helpful descriptions"
 msgstr ""
 "Vistas rediseñadas para ser más fáciles de leer y con descripciones más "
 "útiles"
 
-#: data/mouse-touchpad.metainfo.xml.in:100
+#: data/mouse-touchpad.metainfo.xml.in:109
 msgid ""
 "Add \"Cycle windows\" and \"Move active window to workspace\" as gesture "
 "options"
@@ -76,32 +78,32 @@ msgstr ""
 "Se agregaron opciones de gestos para «Cambiar entre ventanas» y «Mover "
 "ventana activa al área de trabajo»"
 
-#: data/mouse-touchpad.metainfo.xml.in:110
+#: data/mouse-touchpad.metainfo.xml.in:119
 msgid "Update for OS 7"
 msgstr "Actualizado a OS 7"
 
-#: data/mouse-touchpad.metainfo.xml.in:118
-#: data/mouse-touchpad.metainfo.xml.in:131
+#: data/mouse-touchpad.metainfo.xml.in:127
+#: data/mouse-touchpad.metainfo.xml.in:140
 msgid "New features:"
 msgstr "Nuevas características:"
 
-#: data/mouse-touchpad.metainfo.xml.in:120
+#: data/mouse-touchpad.metainfo.xml.in:129
 msgid "New toggle for “Double-tap and move to drag”"
 msgstr ""
 "Nuevo botón para activar o desactivar «Doble pulsación y mover para "
 "arrastrar»"
 
-#: data/mouse-touchpad.metainfo.xml.in:133
-#: data/mouse-touchpad.metainfo.xml.in:138
+#: data/mouse-touchpad.metainfo.xml.in:142
+#: data/mouse-touchpad.metainfo.xml.in:147
 msgid "Multitouch gesture options"
 msgstr "Opciones de gestos multi toque"
 
-#: data/mouse-touchpad.metainfo.xml.in:137
+#: data/mouse-touchpad.metainfo.xml.in:146
 msgid "Add more snap points to pointer speed sliders"
 msgstr ""
 "Se agregaron más puntos de ancla, y controles deslizantes para velocidades"
 
-#: data/mouse-touchpad.metainfo.xml.in:139
+#: data/mouse-touchpad.metainfo.xml.in:148
 msgid "Redesigned touchpad settings"
 msgstr "Se rediseñó la configuración del panel táctil"
 

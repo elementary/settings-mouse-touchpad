@@ -16,7 +16,7 @@ Homepage: https://github.com/elementary/switchboard-plug-mouse-touchpad
 Package: io.elementary.settings.mouse-touchpad
 Architecture: any
 Depends:
-  gala,
+  gala (>= 9.0.0),
   ${shlibs:Depends},
   ${misc:Depends}
 Enhances: switchboard

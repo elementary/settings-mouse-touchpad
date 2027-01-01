@@ -11,7 +11,7 @@ Build-Depends: debhelper-compat (= 13),
                meson,
                valac (>= 0.22)
 Standards-Version: 4.1.1
-Homepage: https://github.com/elementary/switchboard-plug-mouse-touchpad
+Homepage: https://github.com/elementary/settings-mouse-touchpad
 
 Package: io.elementary.settings.mouse-touchpad
 Architecture: any

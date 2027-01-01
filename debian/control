@@ -19,6 +19,6 @@ Depends:
   gala (>= 9.0.0),
   ${shlibs:Depends},
   ${misc:Depends}
-Enhances: switchboard
+Enhances: io.elementary.settings
 Description: Mouse/Touchpad plug for Switchboard
  This plug configures mouse and touchpad.
